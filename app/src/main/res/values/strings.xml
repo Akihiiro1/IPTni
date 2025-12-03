@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Multi Calculator</string>
+    <string name="calculate">Calculate</string>
+    <string name="clear">Clear</string>
+    <string name="back">Back</string>
+
+    <string-array name="ideal_weight_formulas">
+        <item>Robinson Formula</item>
+        <item>Miller Formula</item>
+        <item>Hamwi Formula</item>
+        <item>Devine Formula</item>
+    </string-array>
+
+
+    <!-- Other strings... -->
+
+    <!-- THIS IS THE NEW ARRAY FOR THE SPINNER -->
+    <!-- <string-array name="ideal_weight_formulas">
+        <item>J.D. Robinson Formula (1983)</item>
+        <item>D.R. Miller Formula (1983)</item>
+        <item>G.J. Hamwi Formula (1964)</item>
+        <item>B.J. Devine Formula (1974)</item>
+    </string-array> -->
+
+    <!-- <string name="app_name">My Application</string> -->
+
+    <!-- Other strings you might have... -->
+
+    <!-- THIS IS THE NEW ARRAY FOR THE IDEAL WEIGHT SPINNER -->
+    <!-- <string-array name="ideal_weight_formulas">
+        <item>J.D. Robinson Formula (1983)</item>
+        <item>D.R. Miller Formula (1983)</item>
+        <item>G.J. Hamwi Formula (1964)</item>
+        <item>B.J. Devine Formula (1974)</item>
+    </string-array> -->
+</resources>

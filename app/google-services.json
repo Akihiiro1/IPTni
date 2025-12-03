@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828733681734",
+    "project_id": "bmicalculator-f85a8",
+    "storage_bucket": "bmicalculator-f85a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828733681734:android:1a6ef1c57221a6c034da47",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9T988nb7BGVIFDxFC_QxYqYJYl8qwD5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base application theme.
+        By setting the parent to a Material 3 theme, all M3 styles and attributes
+        become available to your app.
+    -->
+    <style name="Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!--
+            Customize your Material 3 theme here. For example:
+            <item name="colorPrimary">@color/my_light_primary</item>
+        -->
+    </style>
+</resources>
